@@ -3,138 +3,121 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Yechan Yang — Ph.D. student in Biomedical Engineering at Seoul National University." />
+    <meta name="description" content="Yechan Yang — Ph.D. student in Biomedical Engineering at Seoul National University. Adaptive Neural Engineering." />
     <title>Yechan Yang</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="./styles.css" />
-    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12" defer></script>
-    <script src="./script.js" defer></script>
+    <link rel="stylesheet" href="./assets/css/styles.css?v=20261213" />
+    <script src="./assets/js/script.js?v=20261213" defer></script>
+    <script src="./assets/js/cursor.js?v=20261213" defer></script>
   </head>
-  <body>
+  <body class="home-page">
+    <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site-header">
-      <a class="site-name" href="#top">Yechan Yang</a>
+      <a class="site-name" href="./index.html" aria-current="page">Yechan Yang</a>
       <nav aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#publications">Publications</a>
-        <a href="#updates">Updates</a>
-        <a href="./Yechan_Yang_CV.pdf" target="_blank">CV</a>
+        <a href="./index.html" aria-current="page">Home</a>
+        <a href="./publications.html">Publications</a>
+        <a href="./about.html">About</a>
+        <a href="./updates.html">Updates</a>
+        <a href="./Yechan_Yang_CV.pdf" target="_blank" rel="noreferrer">CV</a>
       </nav>
     </header>
-
-    <main id="top">
+    <main id="main-content">
       <section class="intro" aria-labelledby="intro-title">
         <div class="intro-copy">
-          <h1 id="intro-title" class="typed-heading" aria-label="Hello, I'm an Engineer and a Researcher"><span id="typed" aria-hidden="true">Hello, I'm an Engineer</span></h1>
-          <p class="role"><strong>Ph.D. student · Biomedical Engineering</strong> at SNU</p>
-          <p class="research-interest">I research future interfaces across AI and neural engineering.</p>
+          <h1 id="intro-title" class="typed-heading" aria-label="Hello, I'm a Researcher and an Engineer"><span id="typed" aria-hidden="true">Hello, I'm a Researcher</span></h1>
+          <p class="role">Ph.D. student in Biomedical Engineering<br /><span>Seoul National University</span></p>
+          <p class="research-interest"><strong>I explore new ways to connect biological and artificial intelligence.</strong></p>
           <p class="contact-links">
             <a href="mailto:santachan@snu.ac.kr">Email</a>
             <a href="https://www.linkedin.com/in/yechan-yang-764884272" target="_blank" rel="noreferrer">LinkedIn</a>
-            <a href="./Yechan_Yang_CV.pdf" target="_blank">CV</a>
+            <a href="./Yechan_Yang_CV.pdf" target="_blank" rel="noreferrer">CV</a>
           </p>
         </div>
-        <img class="profile-photo" src="./profile.jpg" alt="Yechan Yang" />
+        <img class="profile-photo" src="./assets/images/profile.webp" alt="Yechan Yang beneath cherry blossoms" width="755" height="1006" />
       </section>
-
-      <section class="section" id="about">
-        <h2>About</h2>
-        <div class="about-grid">
+      <section class="section about-intro" id="about" aria-labelledby="about-title">
+        <h2 id="about-title">About</h2>
+        <div class="about-copy">
+          <p>I am a <strong>Ph.D. student in Biomedical Engineering</strong> at <strong>Seoul National University</strong>, working with Prof. Seongjun Park at BMIL. My interdisciplinary background spans mechanical engineering, computer science, and neural engineering.</p>
+          <p>My research explores how artificial systems can interact with <strong>living neural networks</strong> to understand, modulate, and extend their capabilities. I develop <strong>bidirectional neural interfaces</strong> that connect biological neural systems with <strong>computational models</strong>, ranging from virtual neurons to artificial intelligence.</p>
+          <p>My long-term vision is to create hybrid systems that <strong>integrate biological and artificial intelligence</strong> to enable new neural and cognitive capabilities.</p>
+        </div>
+      </section>
+      <section class="section research-section" id="research" aria-labelledby="research-title">
+        <div class="research-heading">
           <div>
-            <h3>Education</h3>
-            <div class="timeline">
-              <article><time>2026–present</time><div class="timeline-entry"><img class="institution-logo institution-logo-snu" src="./assets/affiliations/snu.png" alt="" aria-hidden="true" /><p><strong>Seoul National University</strong><br />Ph.D. in Biomedical Engineering</p></div></article>
-              <article><time>2022–2024</time><div class="timeline-entry"><img class="institution-logo" src="./assets/affiliations/korea-university.png" alt="" aria-hidden="true" /><p><strong>Korea University</strong><span class="timeline-detail">M.S. in Computer Science and Engineering</span><span class="timeline-meta">GPA 4.44/4.50 (99.4)</span></p></div></article>
-              <article><time>2016–2022</time><div class="timeline-entry"><img class="institution-logo" src="./assets/affiliations/korea-university.png" alt="" aria-hidden="true" /><p><strong>Korea University</strong><span class="timeline-detail">B.S. in Mechanical Engineering</span><span class="timeline-meta">GPA 3.82/4.50 (93.2)</span></p></div></article>
-            </div>
+            <p class="research-label">Research direction</p>
+            <h2 id="research-title">Adaptive Neural Engineering</h2>
           </div>
-          <div>
-            <h3>Research experience</h3>
-            <div class="timeline">
-              <article><time>2025–present</time><div class="timeline-entry"><img class="institution-logo institution-logo-snu" src="./assets/affiliations/snu.png" alt="" aria-hidden="true" /><p><strong>Seoul National University</strong><span class="timeline-detail">BMIL · PI: Seongjun Park</span><span class="timeline-meta">BCI · Biocomputing</span></p></div></article>
-              <article><time>2024–2025</time><div class="timeline-entry"><img class="institution-logo" src="./assets/affiliations/kist.png" alt="" aria-hidden="true" /><p><strong>Korea Institute of Science and Technology</strong><span class="timeline-detail">WRL · PI: Byounghyun Yoo</span><span class="timeline-meta">Signal Processing</span></p></div></article>
-              <article><time>2022–2024</time><div class="timeline-entry"><img class="institution-logo" src="./assets/affiliations/korea-university.png" alt="" aria-hidden="true" /><p><strong>Korea University</strong><span class="timeline-detail">DXP · PI: Gerard Jounghyun Kim</span><span class="timeline-meta">VR · Cybersickness · HCI</span></p></div></article>
+          <a class="section-link research-overview" href="./research.html" target="_blank" rel="noreferrer" aria-label="Research overview: open the research vision and its background in a new tab">Research overview <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="research-grid">
+          <article class="research-card" aria-labelledby="in-vitro-title">
+            <div class="research-visual research-visual-vitro">
+              <img src="./assets/research/biological-computing.webp" width="1254" height="1254" loading="lazy" decoding="async" alt="An organoid on a microelectrode array." />
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="skills">
-        <h2>Skills</h2>
-        <div class="capability-grid">
-          <article class="capability-card">
-            <h3>AI &amp; Signal Analysis</h3>
-            <ul class="capability-tags"><li>Machine Learning</li><li>Time-Series Analysis</li><li>Signal Processing</li></ul>
+            <div class="research-card-copy">
+              <p class="research-axis">In vitro</p>
+              <h3 id="in-vitro-title">Biological computing</h3>
+              <p>I aim to connect living neural networks with computational models to study information processing and closed-loop learning.</p>
+            </div>
           </article>
-          <article class="capability-card">
-            <h3>Software &amp; XR</h3>
-            <ul class="capability-tags"><li>Python</li><li>C/C++</li><li>C#</li><li>Unity</li><li>Arduino</li><li>XR Development</li></ul>
-          </article>
-          <article class="capability-card">
-            <h3>Neural Engineering</h3>
-            <ul class="capability-tags"><li>Neural Recording</li><li>In Vivo Research</li><li>In Vitro Cell Culture</li><li>Stereotaxic Surgery</li></ul>
+          <article class="research-card" aria-labelledby="in-vivo-title">
+            <div class="research-visual research-visual-vivo">
+              <img src="./assets/research/adaptive-brain-interfaces.webp" width="1254" height="1254" loading="lazy" decoding="async" alt="A schematic brain with a neural probe." />
+            </div>
+            <div class="research-card-copy">
+              <p class="research-axis">In vivo</p>
+              <h3 id="in-vivo-title">Adaptive brain interfaces</h3>
+              <p>I aim to estimate neural states from brain activity and behavior, and use state-dependent feedback to study learning and plasticity.</p>
+            </div>
           </article>
         </div>
       </section>
-
-      <section class="section" id="publications">
-        <div class="section-title">
-          <h2>Publications</h2>
-          <p>* co-first authors</p>
-        </div>
-        <details class="publication-group" open>
-          <summary><span class="publication-kind-heading">Papers</span><span class="publication-count">8</span></summary>
-          <ol class="publication-list">
-          <li class="publication-card"><div class="publication-content"><div class="publication-badges"><span class="pub-year">2026</span><span class="publication-badge publication-type publication-type-journal">Journal</span><span class="publication-badge publication-metric">Q1</span><span class="publication-badge publication-metric">IF 4.9</span></div><h4 class="pub-title">Trunk Motion Reflects Center-of-Pressure Dynamics and Supports Markerless Single-Camera Postural Sway Assessment</h4><p class="authors"><strong>Y. Yang*</strong>, E. Chang*, and B. Yoo</p><p class="venue-line"><em>Scientific Reports</em></p><div class="publication-footer"><img class="publication-logo publication-logo-sr" src="./assets/venues/scientific-reports-user.png" alt="Scientific Reports" /><a class="publication-action" href="https://www.nature.com/articles/s41598-026-68104-6" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a></div></div></li>
-          <li class="publication-card"><div class="publication-content"><div class="publication-badges"><span class="pub-year">2026</span><span class="publication-badge publication-type publication-type-journal">Journal</span><span class="publication-badge publication-metric">Q1</span><span class="publication-badge publication-metric">IF 29.1</span></div><h4 class="pub-title">1-D Collocated Dual-Gradient Sensory Fibers for Comprehensive Sensing and Decoding of Complex Human Motion and Physiology</h4><p class="authors">Y. Lee*, S. Jeon*, M. Kim*, J. Won, J. Yeo, K. Jo, S. Lee, K. Park, <strong>Y. Yang</strong>, et al.</p><p class="venue-line"><em>Advanced Materials</em></p><div class="publication-footer"><img class="publication-logo publication-logo-wide" src="./assets/venues/advanced-materials-user.png" alt="Advanced Materials" /><a class="publication-action" href="https://doi.org/10.1002/adma.74328" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a></div></div></li>
-          <li class="publication-card"><div class="publication-content"><div class="publication-badges"><span class="pub-year">2026</span><span class="publication-badge publication-type publication-type-international">International Conference</span></div><h4 class="pub-title">JourneyVR: Designing for Continuous Workflow Experience in Virtual Reality</h4><p class="authors">M. Kim, J. Ryu*, <strong>Y. Yang*</strong>, and G. Kim</p><p class="venue-line"><em>ACM Conference on Human Factors in Computing Systems (CHI 2026)</em><span>Top 1% HCI conference</span></p><div class="publication-footer"><img class="publication-logo publication-logo-wide" src="./assets/venues/chi-2026-user.png" alt="CHI 2026" /><a class="publication-action" href="https://doi.org/10.1145/3772318.3790511" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a></div></div></li>
-          <li class="publication-card"><div class="publication-content"><div class="publication-badges"><span class="pub-year">2025</span><span class="publication-badge publication-type publication-type-journal">Journal</span><span class="publication-badge publication-metric">Q1</span><span class="publication-badge publication-metric">IF 4.9</span></div><h4 class="pub-title">Effects of Mini-Map Usage and Spatial Ability on Cybersickness in Virtual Reality Navigation</h4><p class="authors"><strong>Y. Yang*</strong>, J. Park, G. Kim, and H. Kim</p><p class="venue-line"><em>International Journal of Human–Computer Interaction</em></p><div class="publication-footer"><img class="publication-logo publication-logo-wide" src="./assets/venues/ijhci-user.png" alt="International Journal of Human-Computer Interaction" /><a class="publication-action" href="https://doi.org/10.1080/10447318.2025.2579783" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a></div></div></li>
-          <li class="publication-card"><div class="publication-content"><div class="publication-badges"><span class="pub-year">2025</span><span class="publication-badge publication-type publication-type-international">International Conference</span></div><h4 class="pub-title">StreamSplat: A Hybrid Client-Server Architecture for Neural Graphics using Depth-based Fusion on the Web</h4><p class="authors">S. Park*, <strong>Y. Yang*</strong>, M. Kim, and B. Yoo</p><p class="venue-line"><em>International Conference on 3D Web Technology (Web3D 2025)</em><span>Best Paper Award</span></p><div class="publication-footer"><img class="publication-logo publication-logo-wide" src="./assets/venues/web3d-2025.png" alt="Web3D 2025" /><a class="publication-action" href="https://doi.org/10.1145/3746237.3746316" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a></div></div></li>
-          <li class="publication-card"><div class="publication-content"><div class="publication-badges"><span class="pub-year">2025</span><span class="publication-badge publication-type publication-type-international">International Conference</span></div><h4 class="pub-title">The Impact of Observer Presence on Trainees’ Mental States and Performance in Remote Military Training with Virtual Humans in Mixed Reality</h4><p class="authors">J. Park, <strong>Y. Yang</strong>, G. Kim, and H. Kim</p><p class="venue-line"><em>ACM Conference on Human Factors in Computing Systems (CHI 2025)</em><span>Top 1% HCI conference</span></p><div class="publication-footer"><img class="publication-logo" src="./assets/venues/chi-2025-user.png" alt="CHI 2025" /><a class="publication-action" href="https://doi.org/10.1145/3706598.3713515" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a></div></div></li>
-          <li class="publication-card"><div class="publication-content"><div class="publication-badges"><span class="pub-year">2025</span><span class="publication-badge publication-type publication-type-journal">Journal</span><span class="publication-badge publication-metric">Q1</span><span class="publication-badge publication-metric">IF 5.0</span></div><h4 class="pub-title">BalanceVR: VR-Based Balance Training to Increase Tolerance to VR Sickness</h4><p class="authors"><strong>Y. Yang*</strong>, S. Kang*, M. Kim, G. Kim, and H. Kim</p><p class="venue-line"><em>Virtual Reality</em></p><div class="publication-footer"><img class="publication-logo publication-logo-wide" src="./assets/venues/virtual-reality-springer-user.png" alt="Springer Virtual Reality" /><a class="publication-action" href="https://doi.org/10.1007/s10055-024-01097-7" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a></div></div></li>
-          <li class="publication-card"><div class="publication-content"><div class="publication-badges"><span class="pub-year">2024</span><span class="publication-badge publication-type publication-type-international">International Conference</span></div><h4 class="pub-title">RPG: Rotation Technique in VR Locomotion Using Peripheral Gaze</h4><p class="authors">J. Lee, H. Kim, <strong>Y. Yang</strong>, and G. Kim</p><p class="venue-line"><em>ACM Symposium on Eye Tracking Research &amp; Applications (ETRA 2024)</em></p><div class="publication-footer"><img class="publication-logo publication-logo-wide" src="./assets/venues/etra-2024-user.png" alt="ETRA 2024" /><a class="publication-action" href="https://doi.org/10.1145/3655609" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a></div></div></li>
-          </ol>
-        </details>
-        <details class="publication-group" open>
-          <summary><span class="publication-kind-heading">Conference posters</span><span class="publication-count">6</span></summary>
-          <ol class="publication-list poster-publication-list">
-          <li class="publication-card"><div class="publication-content"><div class="publication-badges"><span class="pub-year">2025</span><span class="publication-badge publication-type publication-type-international">International Conference</span></div><h4 class="pub-title">JourneyVR: Experience Design for Continuous Timed Activities in Virtual Reality</h4><p class="authors">M. Kim, <strong>Y. Yang</strong>, and G. Kim</p><p class="venue-line"><em>IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct 2025)</em></p><div class="publication-footer"><img class="publication-logo publication-logo-wide" src="./assets/venues/ismar-2025-user.png" alt="ISMAR 2025" /><a class="publication-action" href="https://doi.org/10.1109/ISMAR-Adjunct68609.2025.00196" target="_blank" rel="noreferrer">Poster <span aria-hidden="true">↗</span></a></div></div></li>
-          <li class="publication-card"><div class="publication-content"><div class="publication-badges"><span class="pub-year">2025</span><span class="publication-badge publication-type publication-type-domestic">Domestic Conference</span></div><h4 class="pub-title">Real-time Hybrid Rendering of Gaussian Splats and Meshes using Depth-based Fusion</h4><p class="authors">S. Park, <strong>Y. Yang</strong>, M. Kim, and B. Yoo</p><p class="venue-line"><em>Society for Computational Design and Engineering 2025 Summer Conference</em></p></div></li>
-          <li class="publication-card"><div class="publication-content"><div class="publication-badges"><span class="pub-year">2024</span><span class="publication-badge publication-type publication-type-international">International Conference</span></div><h4 class="pub-title">u-DFOV: User-Activated Dynamic Field of View Restriction for Managing Cybersickness and Task Performance</h4><p class="authors"><strong>Y. Yang</strong>, H. Kim, and G. Kim</p><p class="venue-line"><em>IEEE Conference on Virtual Reality and 3D User Interfaces (IEEE VR 2024)</em></p><div class="publication-footer"><img class="publication-logo publication-logo-wide" src="./assets/venues/ieee-vr-2024.png" alt="IEEE VR 2024" /><a class="publication-action" href="https://doi.org/10.1109/VRW62533.2024.00161" target="_blank" rel="noreferrer">Poster <span aria-hidden="true">↗</span></a></div></div></li>
-          <li class="publication-card"><div class="publication-content"><div class="publication-badges"><span class="pub-year">2024</span><span class="publication-badge publication-type publication-type-international">International Conference</span></div><h4 class="pub-title">PianoFMS: Real-time Evaluation of Cybersickness by Keyboard Fingering</h4><p class="authors"><strong>Y. Yang</strong>, H. Kim, J. Kim, and G. Kim</p><p class="venue-line"><em>IEEE Conference on Virtual Reality and 3D User Interfaces (IEEE VR 2024)</em></p><div class="publication-footer"><img class="publication-logo publication-logo-wide" src="./assets/venues/ieee-vr-2024.png" alt="IEEE VR 2024" /><a class="publication-action" href="https://doi.org/10.1109/VRW62533.2024.00162" target="_blank" rel="noreferrer">Poster <span aria-hidden="true">↗</span></a></div></div></li>
-          <li class="publication-card"><div class="publication-content"><div class="publication-badges"><span class="pub-year">2023</span><span class="publication-badge publication-type publication-type-international">International Conference</span></div><h4 class="pub-title">The Effects of Customized Strategies for Reducing VR Sickness</h4><p class="authors"><strong>Y. Yang</strong>, H. Kim, and G. Kim</p><p class="venue-line"><em>ACM Symposium on Virtual Reality Software and Technology (VRST 2023)</em></p><div class="publication-footer"><img class="publication-logo publication-logo-wide" src="./assets/venues/vrst-2023.png" alt="VRST 2023" /><a class="publication-action" href="https://doi.org/10.1145/3611659.3617208" target="_blank" rel="noreferrer">Poster <span aria-hidden="true">↗</span></a></div></div></li>
-          <li class="publication-card"><div class="publication-content"><div class="publication-badges"><span class="pub-year">2023</span><span class="publication-badge publication-type publication-type-international">International Conference</span></div><h4 class="pub-title">FakeBand: Virtual Band Music Performance with Balanced Interface for Individual Score/Rhythm Play and Inter-player Expression Coordination</h4><p class="authors">S. Song, <strong>Y. Yang</strong>, J. Lee, and G. Kim</p><p class="venue-line"><em>IEEE Conference on Virtual Reality and 3D User Interfaces (IEEE VR 2023)</em></p><div class="publication-footer"><img class="publication-logo publication-logo-wide" src="./assets/venues/ieee-vr-2023.png" alt="IEEE VR 2023" /><a class="publication-action" href="https://doi.org/10.1109/VRW58643.2023.00171" target="_blank" rel="noreferrer">Poster <span aria-hidden="true">↗</span></a></div></div></li>
-          </ol>
-        </details>
+      <section class="section selected-publications" id="selected-publications" aria-labelledby="selected-publications-title">
+        <div class="section-title"><h2 id="selected-publications-title">Selected Publications</h2><a class="section-link" href="./publications.html">All publications <span aria-hidden="true">↗</span></a></div>
+        <p class="publication-key">* co-first authors</p>
+        <ol class="publication-list">
+          <li class="publication-row">
+            <time class="pub-year" datetime="2026">2026</time>
+            <div class="publication-content">
+              <h3 class="pub-title"><a href="https://www.nature.com/articles/s41598-026-68104-6" target="_blank" rel="noreferrer">Trunk Motion Reflects Center-of-Pressure Dynamics and Supports Markerless Single-Camera Postural Sway Assessment</a></h3>
+              <p class="authors"><strong>Y. Yang*</strong>, E. Chang*, and B. Yoo</p>
+            </div>
+            <div class="publication-venue"><p class="venue-name"><span class="venue-label">Scientific Reports</span></p></div>
+            <a class="publication-action" href="https://www.nature.com/articles/s41598-026-68104-6" target="_blank" rel="noreferrer" aria-label="Read Trunk Motion Reflects Center-of-Pressure Dynamics and Supports Markerless Single-Camera Postural Sway Assessment"><span aria-hidden="true">↗</span></a>
+          </li>
+          <li class="publication-row">
+            <time class="pub-year" datetime="2025">2025</time>
+            <div class="publication-content">
+              <h3 class="pub-title"><a href="https://doi.org/10.1080/10447318.2025.2579783" target="_blank" rel="noreferrer">Effects of Mini-Map Usage and Spatial Ability on Cybersickness in Virtual Reality Navigation</a></h3>
+              <p class="authors"><strong>Y. Yang*</strong>, J. Park, G. Kim, and H. Kim</p>
+            </div>
+            <div class="publication-venue"><p class="venue-name"><abbr class="venue-label" title="International Journal of Human–Computer Interaction">IJHCI</abbr></p></div>
+            <a class="publication-action" href="https://doi.org/10.1080/10447318.2025.2579783" target="_blank" rel="noreferrer" aria-label="Read Effects of Mini-Map Usage and Spatial Ability on Cybersickness in Virtual Reality Navigation"><span aria-hidden="true">↗</span></a>
+          </li>
+          <li class="publication-row">
+            <time class="pub-year" datetime="2025">2025</time>
+            <div class="publication-content">
+              <h3 class="pub-title"><a href="https://doi.org/10.1007/s10055-024-01097-7" target="_blank" rel="noreferrer">BalanceVR: VR-Based Balance Training to Increase Tolerance to VR Sickness</a></h3>
+              <p class="authors"><strong>Y. Yang*</strong>, S. Kang*, M. Kim, G. Kim, and H. Kim</p>
+            </div>
+            <div class="publication-venue"><p class="venue-name"><span class="venue-label">Virtual Reality</span></p></div>
+            <a class="publication-action" href="https://doi.org/10.1007/s10055-024-01097-7" target="_blank" rel="noreferrer" aria-label="Read BalanceVR: VR-Based Balance Training to Increase Tolerance to VR Sickness"><span aria-hidden="true">↗</span></a>
+          </li>
+        </ol>
       </section>
-
       <section class="section" id="updates">
-        <h2>Recent updates</h2>
-        <div class="updates-list">
-          <article><time datetime="2026-10">Oct 2026</time><p>Selected as a participant in the SNU AI.MED Program at Seoul National University.</p></article>
-          <article><time datetime="2026-09">Sep 2026</time><p>Selected for the Doctoral Excellence Scholarship (STEM) from the Korea Student Aid Foundation.</p></article>
-          <article><time datetime="2026-08">Aug 2026</time><p>Received the Minister of Health and Welfare Award (1st place) at the 7th NRC Assistive Device Hackathon.</p></article>
-          <article><time datetime="2026-06">Jun 2026</time><p>Selected as an SNU Grand Quest Maker.</p></article>
-          <article><time datetime="2026-03">Mar 2026</time><p>Started my Ph.D. in Biomedical Engineering at BMIL, Seoul National University.</p></article>
-          <article><time datetime="2025-09">Sep 2025</time><p>Joined BMIL at Seoul National University as a research assistant.</p></article>
-          <article><time datetime="2025-09">Sep 2025</time><p>Received the Best Paper Award at Web3D 2025.</p></article>
-          <article><time datetime="2024-08">Aug 2024</time><p>Joined WRL at KIST as a research assistant.</p></article>
-          <article><time datetime="2024-08">Aug 2024</time><p>Graduated from Korea University with an M.S. in Computer Science and Engineering.</p></article>
-        </div>
-        <details class="more-section">
-          <summary>Earlier updates <span>4</span></summary>
-          <div class="updates-list archived-updates">
-            <article><time datetime="2023-08">Aug 2023</time><p>Received an Outstanding Research Award from the Korea Electronics Association.</p></article>
-            <article><time datetime="2023-04">Apr 2023</time><p>Received the Outstanding Exhibition Center Award at ITRC.</p></article>
-            <article><time datetime="2022-09">Sep 2022</time><p>Received the IITP President’s Award (4th place) at ICT Challenge 2022.</p></article>
-            <article><time datetime="2022-08">Aug 2022</time><p>Graduated from Korea University with a B.S. in Mechanical Engineering.</p></article>
-          </div>
-        </details>
+        <div class="section-title"><h2>Recent updates</h2><a class="section-link" href="./updates.html">All updates <span aria-hidden="true">↗</span></a></div>
+        <div class="updates-list"><article><time datetime="2026-10">Oct 2026</time><p>Selected as a participant in the SNU AI.MED Program at Seoul National University.</p></article>
+<article><time datetime="2026-09">Sep 2026</time><p>Selected for the Doctoral Excellence Scholarship (STEM) from the Korea Student Aid Foundation.</p></article>
+<article><time datetime="2026-08">Aug 2026</time><p>Received the Minister of Health and Welfare Award (1st place) at the 7th NRC Assistive Device Hackathon.</p></article>
+<article><time datetime="2026-06">Jun 2026</time><p>Selected as an SNU Grand Quest Maker.</p></article></div>
       </section>
     </main>
-
     <footer>
       <p>Yechan Yang · Seoul, Korea</p>
       <p><a href="mailto:santachan@snu.ac.kr">santachan@snu.ac.kr</a></p>
