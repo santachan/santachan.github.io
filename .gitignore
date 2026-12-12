@@ -1,0 +1,22 @@
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Local previews, scratch files, and dependencies
+work/
+outputs/
+tmp/
+node_modules/
+.venv/
+__pycache__/
+*.log
+*.tmp
+*.bak
+
+# Local environment configuration
+.env
+.env.*
+!.env.example
